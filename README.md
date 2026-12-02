@@ -1,10 +1,20 @@
 # Simple Keylogger Detection Lab
 
-A Windows lab for comparing outbound connection activity during 30 seconds of idle time and 30 seconds of typing. 
+Learn how Python keylogger spyware works and how to detect suspicious network activity on your computer using Windows PowerShell.
 
-For this experiment:
-- **Your own test machine:** Run the keylogger on a computer you own or have permission to test.
-- **Synthetic input:** Type fake passwords, made-up credit card numbers, and dummy messages instead of real sensitive information.
+## 🎥 Video Tutorial
+
+I highly recommend watching the video before starting this lab, as it demonstrates how a keylogger sends data to a **remote server** and how we can detect it.
+
+<a href="YOUTUBE_VIDEO_URL" target="_blank"><img width="600" alt="Python Keylogger - How Hackers Spy on Your Keyboard" src="./Keylogger_Thumbnail.png"/></a>
+
+## Before You Begin
+
+Unlike in the video, this lab is designed to run locally on your computer. This way, you don't need to set up a remote server or deal with the security risks of making our deliberately oversimplified code public.
+
+You can follow along with the exact same commands from the video, detecting suspicious network activity in your PowerShell report instead of `logger.py` from video. The PowerShell detection commands **ignore local network traffic**, and so `logger.py` can only be detected if it communicates with a remote server (which I don't reccomend recreating simply for the sake of demonstration - watch the video instead).
+
+⚠️ Only experiment on **your own computer** and use **fake keyboard inputs** - not actual passwords or credit cards.
 
 ## Repository layout
 
