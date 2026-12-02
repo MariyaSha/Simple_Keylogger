@@ -6,7 +6,7 @@ Learn how Python keylogger spyware works and how to detect suspicious network ac
 
 I highly recommend watching the video before starting this lab, as it demonstrates how a keylogger sends data to a **remote server** and how we can detect it.
 
-<a href="YOUTUBE_VIDEO_URL" target="_blank"><img width="600" alt="Python Keylogger - How Hackers Spy on Your Keyboard" src="./Keylogger_Thumbnail.png"/></a>
+<a href="https://youtu.be/eBezcusuBTM" target="_blank"><img width="600" alt="Python Keylogger - How Hackers Spy on Your Keyboard" src="./Keylogger_Thumbnail.png"/></a>
 
 ## Before You Begin
 
